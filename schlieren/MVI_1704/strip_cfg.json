@@ -1,0 +1,44 @@
+{
+  "video": "MVI_1704",
+  "session": "C",
+  "spike_base_x": 375.4,
+  "window_x": [
+    425,
+    1075
+  ],
+  "window_rel_base": [
+    50,
+    700
+  ],
+  "y_corridor": [
+    440,
+    520
+  ],
+  "quad_coeffs": [
+    -0.0003263775943684175,
+    0.3121785843360284,
+    411.1530602982989
+  ],
+  "flow_frames": [
+    30,
+    295
+  ],
+  "lam_px": 161.6,
+  "flag": "OK",
+  "lam_over_ht": 2.529,
+  "lam_windowed_px": [
+    170.7,
+    170.7
+  ],
+  "R_at_half_lam": -0.336,
+  "strip_deg": 2,
+  "ridge_capture": 0.937,
+  "sigma_d": 77,
+  "lam_pass1_px": 143.2,
+  "P_set_psig": 135,
+  "P_set_source": "tank_decay_survey_202607_data.csv schlieren_video column (B: 0032-0040; C: 0150/0152/0163; A: 0816-0822). 1704 stick-free outlet reads ~95 psig.",
+  "mdot_best_gps": 31.9,
+  "mmppx": 0.0626,
+  "h_t_mm": 4.0,
+  "geometry": "manual marks"
+}

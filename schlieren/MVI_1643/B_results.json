@@ -1,0 +1,8 @@
+{
+  "n_frames": 100,
+  "strip_len_px": 427.64500464754644,
+  "lambda_autocorr_px": 104.87484637785067,
+  "lambda_spectrum_px": 104.26392494263989,
+  "lambda_synth_true_px": 90,
+  "lambda_synth_recovered_px": 87.56540571354522
+}

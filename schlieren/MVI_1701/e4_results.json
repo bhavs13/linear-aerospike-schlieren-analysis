@@ -1,0 +1,25 @@
+{
+ "video": "MVI_1701",
+ "upper_deg": 8.89,
+ "lower_deg": 11.09,
+ "sens": {
+  "0.4": [
+   10.22,
+   11.97
+  ],
+  "0.5": [
+   8.89,
+   11.09
+  ],
+  "0.6": [
+   7.94,
+   9.66
+  ]
+ },
+ "fit_x": [
+  394,
+  1194
+ ],
+ "geometry": "manual marks",
+ "note": "Production values quoted in the thesis. A rerun on re-extracted frames gives 9.48/11.56, inside the +-1 deg sensitivity. Do not overwrite."
+}

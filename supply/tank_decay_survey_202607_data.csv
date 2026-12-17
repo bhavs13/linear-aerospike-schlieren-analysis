@@ -1,0 +1,32 @@
+schlieren_video,sensor_video,spike,spike_status,set_pout_psig,dial_lo_psig,dial_hi_psig,dial_max_pm_psi,start_p0_psig,drop_p0_psig,end_p0_psig,rise_p0_psig,duration_s,rise_pout_psig,nonlinear,note
+1475,8977,A,confirmed,110,75,85,5,850,700,490,600,5.0,115,Yes,dial written 85-75 on sheet
+1471,8971,B,confirmed,125,105,105,5,1600,,810,900,12.0,140,Yes,single dial value
+1474,8976,A,confirmed,110,85,90,10,1000,900,710,800,3.0,115,Yes,
+1470,8970,B,confirmed,115,100,105,3.5,2100,2000,1390,1410,9.0,127,Not really,max written 3-4
+1480,9097,B,confirmed,80,55,60,5,700,600,490,500,4.0,80,No,
+1483,9098,B,confirmed,80,55,60,5,570,500,430,480,2.1,84,No,
+1486,9100,B,confirmed,80,40,52,2.5,420,380,180,210,3.2,83,Yes,max written 2-3; near-empty tank
+,9427,B,confirmed,60,48,50,2.5,2000,,1900,,3.0,65,No,sensor-only run; no rise value recorded
+,9428,B,confirmed,160,135,140,7.5,1900,1820,1490,1500,4.08,168,No,max written 5-10
+,9429,B,confirmed,164,135,145,8.5,1600,1500,1325,1400,2.06,162,No,max written 5-12; setpoint 164 confirmed from the test sheet
+,9430,B,confirmed,100,80,85,5,1450,1400,1300,1310,2.10,92,No,
+1620,5833,B,confirmed,140,85,115,4,1280,800,480,900,6.02,145,Yes,max written 3-5
+1626,0024,B,confirmed,100,80,85,1.5,2000,,1700,1720,3.50,104,No,
+1631,0025,B,confirmed,120,90,95,4,1800,1720,1500,1520,3.12,125,No,max written 3-5
+1636,0026,B,confirmed,160,130,140,5,1600,1500,1300,1360,2.27,165,Little,
+1640,0032,B,confirmed,65,55,60,2.5,1480,1410,1310,1330,3.0,70,No,max written 2-3
+1641,0033,B,confirmed,75,60,65,2.5,1350,1300,1120,1180,4.20,76,No,max written 2-3
+1643,0035,B,confirmed,100,80,85,4,1200,1120,900,1000,4.0,105,No,max written 3-5
+1644,0036,B,confirmed,115,85,90,4,1000,960,750,800,3.44,110,No,max written 3-5; start value corrected from the lab notebook
+1645,0037,B,confirmed,110,80,85,3,750,660,500,600,2.43,115,No,max written 2-4
+1647,0039,B,confirmed,150,70,90,4,680,500,400,500,3.05,155,Yes,max written 3-5
+1648,0040,B,confirmed,180,45,65,4,500,400,300,380,3.40,185,Yes,max written 3-5; near-empty tank
+1699,0150,C,confirmed,140,115,120,4,1640,1590,1230,1300,4.43,145,No,max written 3-5
+1701,0152,C,confirmed,145,110,125,6.5,1400,1310,600,710,10.07,155,Yes,max written 5-8
+1704,0163,C,confirmed,135,60,95,4,880,700,300,400,11.44,120,Yes,max written 3-5; stick runs; stick-free portion outlet reads ~95 psig (dial drop coincides with stick insertion)
+1710,0816,A,confirmed,150,125,135,7.5,2000,,1600,1630,4.0,155,No,max written 5-10; no drop value recorded
+1712,0817,A,confirmed,105,85,95,6.5,1730,1600,1400,1420,5.29,112.5,No,max written 5-8
+1714,0818,A,confirmed,75,60,65,3,1520,1490,1250,1280,6.08,80,No,max written 2-4
+1717,0819,A,confirmed,145,110,125,9,1300,1250,900,940,4.57,150,No,max written 8-10
+1719,0820,A,confirmed,175,105,145,7.5,1000,900,520,620,4.58,185,Yes,max written 5-10
+1722,0822,A,confirmed,60,47.5,47.5,1.5,720,700,580,600,4.22,65,No,single dial value; max written 1-2

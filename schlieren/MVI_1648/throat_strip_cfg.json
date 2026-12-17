@@ -1,0 +1,42 @@
+{
+  "video": "MVI_1648",
+  "variant": "throat strip (near-base band)",
+  "window_x": [
+    375,
+    845
+  ],
+  "window_rel_base": [
+    0,
+    470
+  ],
+  "y_corridor": [
+    379,
+    499
+  ],
+  "y_corridor_rel_base_cl": [
+    150,
+    30
+  ],
+  "quad_coeffs": [
+    -0.00048362076228966806,
+    0.4822602100893874,
+    323.4201953399793
+  ],
+  "lam_px": 150.1,
+  "flag": "OK",
+  "lam_over_ht": 1.351,
+  "lam_windowed_px": [
+    157.5,
+    157.5
+  ],
+  "R_at_half_lam": -0.399,
+  "sigma_d": 73,
+  "lam_pass1_px": 134.9,
+  "cycles": 3.18,
+  "rms_along_strip": 11.39,
+  "rms_along_prod_strip": 11.357,
+  "ridge_capture": 0.926,
+  "production_lam_px": 153.4,
+  "production_lam_over_ht": 1.38,
+  "geometry": "manual marks"
+}

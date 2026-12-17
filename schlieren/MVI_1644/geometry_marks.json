@@ -1,0 +1,26 @@
+{
+  "video": "MVI_1644",
+  "spike_base_top": [
+    138.2,
+    513.6
+  ],
+  "spike_base_bottom": [
+    133.7,
+    584.1
+  ],
+  "nozzle_face_p1": [
+    70.1,
+    259.1
+  ],
+  "nozzle_face_p2": [
+    71.6,
+    835.6
+  ],
+  "spike_base_x": 136.0,
+  "nozzle_face_x": 70.8,
+  "base_height_px": 70.5,
+  "camera_tilt_deg": -3.69,
+  "camera_tilt_facecheck_deg": 0.15,
+  "nozzle_face_note": null,
+  "source_frame": "preflow_f5.png"
+}

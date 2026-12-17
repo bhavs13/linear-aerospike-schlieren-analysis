@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+schlieren/frames/
+schlieren/raw_video/
+schlieren/audio_cache/
+schlieren/figures/

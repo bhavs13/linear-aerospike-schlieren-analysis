@@ -1,0 +1,26 @@
+{
+  "video": "MVI_1717",
+  "spike_base_top": [
+    424.0,
+    594.9
+  ],
+  "spike_base_bottom": [
+    424.0,
+    648.5
+  ],
+  "nozzle_face_p1": [
+    344.5,
+    331.9
+  ],
+  "nozzle_face_p2": [
+    348.8,
+    803.2
+  ],
+  "spike_base_x": 424.0,
+  "nozzle_face_x": 346.7,
+  "base_height_px": 53.6,
+  "camera_tilt_deg": 0.0,
+  "camera_tilt_facecheck_deg": 0.53,
+  "nozzle_face_note": null,
+  "source_frame": "preflow_f5.png"
+}
